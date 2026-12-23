@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>HTML5 Canvas</h1>
+
+    <canvas
+      id="canvas"
+      width="300"
+      height="150"
+      style="border: 2px solid black"
+    ></canvas>
+
+    <script>
+      const canvas = document.getElementById("canvas");
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = "Magenta";
+      ctx.fillRect(50, 60, 100, 75);
+      ctx.beginPath();
+      ctx.arc(150, 75, 10, 0, Math.PI * 2);
+      ctx.fillStyle = "cyan";
+      ctx.fill();
+    </script>
+  </body>
+</html>
